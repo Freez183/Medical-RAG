@@ -1,0 +1,23 @@
+[project]
+name = "medical-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13,<4.0"
+dependencies = [
+    "fastapi[standard]>=0.135.2",
+    "gradio>=6.10.0",
+    "httpx>=0.28.1",
+    "langchain>=1.2.12",
+    "langchain-chroma>=1.1.0",
+    "langchain-mcp-adapters>=0.2.2",
+    "langchain-openai>=1.1.11",
+    "mcp[cli]>=1.26.0",
+    "nltk>=3.9.3",
+    "pdfminer-six>=20260107",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.2.0",
+]
